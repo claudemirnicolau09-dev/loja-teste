@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<title>Produtos</title>
+<style>
+body { font-family: Arial, sans-serif; background: #f4f4f4; margin: 0; padding: 30px; }
+.caixa { max-width: 760px; margin: 0 auto; background: #fff; padding: 24px; border-radius: 8px; box-shadow: 0 2px 8px rgba(0,0,0,.1); }
+h1 { margin-top: 0; color: #333; }
+table { width: 100%; border-collapse: collapse; margin-bottom: 20px; }
+th, td { padding: 8px; border-bottom: 1px solid #ddd; text-align: left; }
+input, select { padding: 6px; border: 1px solid #ccc; border-radius: 4px; }
+button, input[type=submit] { padding: 6px 12px; border: 0; border-radius: 4px; background: #2d7ff9; color: #fff; cursor: pointer; }
+.excluir { background: #e74c3c; }
+.erro { color: #e74c3c; }
+</style>
+</head>
+<body>
+<div class="caixa">
+<h1>Produtos</h1><form method="POST" action="/logout" style="float:right">@csrf<button type="submit">Sair</button></form>
+@if ($errors->any())
+<ul class="erro">
+@foreach ($errors->all() as $erro)
+<li>{{ $erro }}</li>
+@endforeach
+</ul>
+@endif
+    <form method="get" action="/produtos" style="margin-bottom:16px">
+        <select name="categoria">
+            <option value="">Todas as categorias</option>
+            @foreach ($categorias as $c)
+                <option value="{{ $c->id }}" @if ($filtro == $c->id) selected @endif>{{ $c->nome }}</option>
+            @endforeach
+        </select>
+        <button type="submit">Filtrar</button>
+    </form>
+<table>
+<tr><th>Nome</th><th>Preco</th><th>Estoque</th><th>Categoria</th><th>Acoes</th></tr>
+@foreach ($produtos as $p)
+<tr>
+<td colspan="4">
+<form method="post" action="/produtos/{{ $p->id }}" style="display:flex; gap:8px">
+@csrf
+@method('PUT')
+<input name="nome" value="{{ $p->nome }}">
+<input name="preco" value="{{ number_format($p->preco, 2, ',', '') }}">
+<input name="estoque" value="{{ $p->estoque }}" style="width:70px">
+<select name="categoria_id">
+<option value="">Sem categoria</option>
+@foreach ($categorias as $c)
+<option value="{{ $c->id }}" @if ($p->categoria_id == $c->id) selected @endif>{{ $c->nome }}</option>
+@endforeach
+</select>
+<button type="submit">Salvar</button>
+</form>
+</td>
+<td>
+<form method="post" action="/produtos/{{ $p->id }}">
+@csrf
+@method('DELETE')
+<button type="submit" class="excluir">Excluir</button>
+</form>
+</td>
+</tr>
+@endforeach
+</table>
+<form method="post" action="/produtos">
+@csrf
+<input name="nome" placeholder="Nome">
+<input name="preco" placeholder="Preco">
+<input name="estoque" placeholder="Estoque" style="width:70px">
+<select name="categoria_id">
+<option value="">Sem categoria</option>
+@foreach ($categorias as $c)
+<option value="{{ $c->id }}">{{ $c->nome }}</option>
+@endforeach
+</select>
+<input type="submit" value="Adicionar">
+</form>
+</div>
+</body>
+</html>

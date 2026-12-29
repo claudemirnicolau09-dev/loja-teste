@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustração de uma pulseira azul com fecho amarelo e um QR no centro">
+  <rect width="800" height="1000" fill="#EEF5FC"/>
+  <circle cx="400" cy="500" r="252" fill="#E4EFFA"/>
+  <rect x="196" y="440" width="408" height="120" rx="60" fill="#4A8FD4" stroke="#16324F" stroke-width="14"/>
+  <rect x="230" y="452" width="34" height="96" rx="17" fill="#F5C242"/>
+  <rect x="316" y="416" width="168" height="168" rx="20" fill="#FFFFFF" stroke="#16324F" stroke-width="12"/>
+  <rect x="330" y="430" width="140" height="140" rx="11.200000000000001" fill="#FFFFFF"/>
+  <rect x="333.4" y="433.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="361.4" y="433.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="389.4" y="433.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="417.4" y="433.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="445.4" y="433.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="333.4" y="461.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="389.4" y="461.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="445.4" y="461.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="333.4" y="489.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="361.4" y="489.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="389.4" y="489.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="445.4" y="489.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="389.4" y="517.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="445.4" y="517.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="333.4" y="545.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="361.4" y="545.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="389.4" y="545.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="417.4" y="545.4" width="21.3" height="21.3" fill="#16324F"/>
+  <rect x="445.4" y="545.4" width="21.3" height="21.3" fill="#16324F"/>
+</svg>

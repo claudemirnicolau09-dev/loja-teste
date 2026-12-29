@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustração de um abafador de ruído infantil">
+  <rect width="800" height="1000" fill="#EEF5FC"/>
+  <circle cx="400" cy="500" r="252" fill="#E4EFFA"/>
+  <path d="M252 566V470a148 148 0 0 1 296 0v96" fill="none" stroke="#16324F" stroke-width="26" stroke-linecap="round"/>
+  <rect x="192" y="516" width="118" height="196" rx="59" fill="#4A8FD4"/>
+  <rect x="490" y="516" width="118" height="196" rx="59" fill="#4A8FD4"/>
+  <rect x="220" y="546" width="62" height="136" rx="31" fill="#F5C242"/>
+  <rect x="518" y="546" width="62" height="136" rx="31" fill="#F5C242"/>
+</svg>

@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 1000" role="img" aria-label="Ilustração de uma camisa azul com um coração amarelo no peito">
+  <rect width="800" height="1000" fill="#EEF5FC"/>
+  <circle cx="400" cy="490" r="252" fill="#E4EFFA"/>
+  <path d="M270 300 400 260 530 300 630 358 578 456 530 428 530 680 270 680 270 428 222 456 170 358Z" fill="#4A8FD4" stroke="#16324F" stroke-width="14" stroke-linejoin="round"/>
+  <path d="M352 274q48 48 96 0" fill="none" stroke="#16324F" stroke-width="14" stroke-linecap="round"/>
+  <path d="M400 452c-18-28-56-11-39 19 11 19 39 41 39 41s28-22 39-41c17-30-21-47-39-19Z" fill="#F5C242"/>
+</svg>

@@ -5,10 +5,12 @@ use App\Http\Controllers\OlaController;
 use App\Http\Controllers\ProdutoController;
 use App\Http\Controllers\CategoriaController;
 use App\Http\Controllers\LoginController;
+use App\Http\Controllers\LojaController;
 
-Route::get('/', function () {
-    return redirect('/produtos');
-});
+// Vitrine pública da TEAcolhe
+Route::get('/', [LojaController::class, 'index'])->name('loja');
+Route::get('/produto/{produto}', [LojaController::class, 'show'])->name('loja.produto');
+Route::get('/categoria/{categoria}', [LojaController::class, 'categoria'])->name('loja.categoria');
 
 Route::get('/login', [LoginController::class, 'showLogin'])->name('login');
 Route::post('/login', [LoginController::class, 'login']);
